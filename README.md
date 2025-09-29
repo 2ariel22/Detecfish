@@ -162,29 +162,10 @@ python video_processor.py
 - FPS: 30-60+ dependiendo del modelo
 
 **CPU solamente**
-- Usa modelos optimizados .onnx
 - FPS: 5-15 dependiendo del hardware
 
-**Dispositivos móviles/embebidos**
-- Usa modelos ultra optimizados
-- Reduce resolución de entrada
-
-## 🤝 Contribuciones
-
-Este proyecto está basado en el código original de `marine-detect` y utiliza las mismas dependencias y modelos.
-
-### Cómo Contribuir
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
 
 
-## 👥 Autores
-
-- **Eléonore Charles** - Autor original del proyecto marine-detect
-- **Contribuidores** - Mejoras y funcionalidades adicionales
 
 ## 🙏 Agradecimientos
 
